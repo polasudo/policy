@@ -2,7 +2,7 @@ module github.com/conforma/policy/acceptance
 
 go 1.24.6
 
-toolchain go1.25.7
+toolchain go1.26.0
 
 require (
 	github.com/conforma/cli v0.8.95
